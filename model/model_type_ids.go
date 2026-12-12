@@ -1,3 +1,12 @@
+/* OMIP - Omicron Project Corp Management Tool
+ *
+ * this file is explicitly excluded from the license referenced in the LICENSE file
+ * it contains data derived from the EVE Static Data Export (SDE) of CCP hf.
+ * it is covered under the DEVELOPER LICENSE AGREEMENT
+ * see https://developers.eveonline.com/resource/resources for original source
+ * see https://developers.eveonline.com/resource/license-agreement for DEVELOPER LICENSE AGREEMENT
+ */
+
 package model
 
 // https://developers.eveonline.com/resource/resources

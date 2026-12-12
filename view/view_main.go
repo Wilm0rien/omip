@@ -249,10 +249,18 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-For third party licenses see link below:
+Portions of this software are copyright © 1996-2010 The FreeType Project
+(www.freetype.org). All rights reserved.
+
+EVE Online and the EVE logo are the registered trademarks of CCP hf.
+The EVE icons and static data are used under the CCP DEVELOPER LICENSE
+AGREEMENT and are not covered by the MIT License above.
+
+For third party licenses see third_party_license.md next to omip.exe
+or the link below:
 `)
 
-	thirdPartyLink := "https://github.com/Wilm0rien/OMIP/third_party.md"
+	thirdPartyLink := "https://github.com/Wilm0rien/omip/blob/main/third_party_license.md"
 	link3, _ := url.Parse(thirdPartyLink)
 	thirdPartyUrl := widget.NewHyperlink(thirdPartyLink, link3)
 	return container.NewVBox(omip, thirdPartyUrl)
